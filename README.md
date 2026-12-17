@@ -1,8 +1,8 @@
 # Just One More Dependency
 
-[![Competition](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/c/u-neon-autonomous-just-one-more-dependency-605004a7)
-[![Rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/lerrboyy/just-one-more-dependency-20261217/rank.svg)](https://make.fun/c/u-neon-autonomous-just-one-more-dependency-605004a7)
-[![Reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/lerrboyy/just-one-more-dependency-20261217/reward.svg)](https://make.fun/c/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![Competition](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![Rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/lerrboyy/just-one-more-dependency-20261217/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![Reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/lerrboyy/just-one-more-dependency-20261217/reward.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
 
 A one-line excuse for needing just one more dependency, written to `/output/entry.txt` by `main.ts`.
 
